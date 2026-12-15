@@ -10,7 +10,7 @@
 
 - [Today Sidebar](https://github.com/Chartreuse310/obsidian-today-sidebar) · 集中打开今日日记和常用文件，支持自定义入口、任务数量与完成度显示。[社区插件市场 / Community Directory](https://community.obsidian.md/plugins/ctz-today-sidebar)  
   Open today’s daily note and frequently used files from one sidebar. Customize shortcuts and track task counts and completion rates.
-- [Selection Mark Menu](https://github.com/Chartreuse310/obsidian-selection-mark-menu) · 选中文字后弹出悬浮标注菜单，支持自定义格式、彩色高亮与快速换色。[下载最新版本 / Latest Release](https://github.com/Chartreuse310/obsidian-selection-mark-menu/releases/latest) · [插件管理 / Manage Plugin](https://community.obsidian.md/account/plugins/selection-mark-menu)  
+- [Selection Mark Menu](https://github.com/Chartreuse310/obsidian-selection-mark-menu) · 选中文字后弹出悬浮标注菜单，支持自定义格式、彩色高亮与快速换色。[社区插件市场 / Community Directory](https://community.obsidian.md/plugins/selection-mark-menu)  
   Select text to open a pop-up menu, apply custom formatting, or highlight text and switch colors in one click.
 
 ### 公开项目 · Public Projects
